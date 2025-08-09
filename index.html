@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD Operations</title>
+</head>
+<body>
+    <h1 style="color: rgb(232, 42, 106);">CRUD Operations Example</h1>
+
+    <button onclick="createItem(prompt('Enter new item:'))">Add Item</button>
+    <button onclick="readItems()">Show Items</button>
+    <button onclick="updateItem(prompt('Enter item index:'), prompt('Enter new value:'))">Update Item</button>
+    <button onclick="deleteItem(prompt('Enter item index to delete:'))">Delete Item</button>
+
+    <pre id="output"></pre>
+
+    <script src="main.js"></script>
+</body>
+</html>
